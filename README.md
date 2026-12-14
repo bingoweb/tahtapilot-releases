@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.225 (Taylan)</b> · 14 Aralık 2026 · <a href="../../releases/download/v0.225/tahtapilot_0.225_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.226 (Arya)</b> · 14 Aralık 2026 · <a href="../../releases/download/v0.226/tahtapilot_0.226_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -90,9 +90,7 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 ## Sürümler
 
 <!-- AUTO:HISTORY -->
-| Sürüm | Tarih | Yenilikler |
-| --- | --- | --- |
-| 0.221 | 12 Kasım 2026 | Tahtanın sağındaki tutamaç artık ince ve soluk; video ya da tarayıcı tam ekranken kendiliğinden gizleniyor, istersen menüden 15 dakika gizleyebilirsin. |
+Henüz sürüm yok.
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
