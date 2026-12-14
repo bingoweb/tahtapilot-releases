@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.233 (Melinda)</b> · 14 Aralık 2026 · <a href="../../releases/download/v0.233/tahtapilot_0.233_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.234 (Taylan)</b> · 14 Aralık 2026 · <a href="../../releases/download/v0.234/tahtapilot_0.234_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -90,9 +90,7 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 ## Sürümler
 
 <!-- AUTO:HISTORY -->
-| Sürüm | Tarih | Yenilikler |
-| --- | --- | --- |
-| 0.229 | 14 Aralık 2026 | Telefondan tahtayı karartabilir ya da görüntüyü dondurabilirsiniz. |
+Henüz sürüm yok.
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
