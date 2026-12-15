@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.248 (Melinda)</b> · 15 Aralık 2026 · <a href="../../releases/download/v0.248/tahtapilot_0.248_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.249 (Taylan)</b> · 15 Aralık 2026 · <a href="../../releases/download/v0.249/tahtapilot_0.249_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
