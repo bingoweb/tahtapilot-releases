@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.242 (Melinda)</b> · 15 Aralık 2026 · <a href="../../releases/download/v0.242/tahtapilot_0.242_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.243 (Taylan)</b> · 15 Aralık 2026 · <a href="../../releases/download/v0.243/tahtapilot_0.243_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -90,9 +90,7 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 ## Sürümler
 
 <!-- AUTO:HISTORY -->
-| Sürüm | Tarih | Yenilikler |
-| --- | --- | --- |
-| 0.235 | 14 Aralık 2026 | Sunucu ve tahta yazılımı güvenlik güncellemelerini aldı. |
+Henüz sürüm yok.
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
