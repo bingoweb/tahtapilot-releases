@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.250 (Arya)</b> · 16 Aralık 2026 · <a href="../../releases/download/v0.250/tahtapilot_0.250_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.251 (Melinda)</b> · 16 Aralık 2026 · <a href="../../releases/download/v0.251/tahtapilot_0.251_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -90,9 +90,7 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 ## Sürümler
 
 <!-- AUTO:HISTORY -->
-| Sürüm | Tarih | Yenilikler |
-| --- | --- | --- |
-| 0.246 | 15 Aralık 2026 | Telefon sayfası mobil veride daha hızlı açılır. |
+Henüz sürüm yok.
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
