@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.290 (Melinda)</b> · 17 Aralık 2026 · <a href="../../releases/download/v0.290/tahtapilot_0.290_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.300 (Taylan)</b> · 17 Aralık 2026 · <a href="../../releases/download/v0.300/tahtapilot_0.300_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -90,7 +90,9 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 ## Sürümler
 
 <!-- AUTO:HISTORY -->
-Henüz sürüm yok.
+| Sürüm | Tarih | Yenilikler |
+| --- | --- | --- |
+| 0.300 | 17 Aralık 2026 | Sunum başlatma, tahtayı kapatma ve bağlantı karekodu daha güvenilir çalışır. |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
