@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.363 (Taylan)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.363/tahtapilot_0.363_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.364 (Arya)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.364/tahtapilot_0.364_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.364 | 19 Aralık 2026 | Gönderilen belge doğrudan ve Türkçe programda açılıyor · [Ayrıntılar](../../releases/tag/v0.364) |
 | 0.363 | 19 Aralık 2026 | Sunucunun yardımcı araçları da yenilendi · [Ayrıntılar](../../releases/tag/v0.363) |
 | 0.362 | 18 Aralık 2026 | Sunucunun tamamı yeniden yazıldı · [Ayrıntılar](../../releases/tag/v0.362) |
 | 0.361 | 18 Aralık 2026 | Telefon sayfası ve güncellemeler yeni sunucuda · [Ayrıntılar](../../releases/tag/v0.361) |
 | 0.360 | 18 Aralık 2026 | Otomatik güncellemenin ardından tahtada "Relogin or restarts required!" penceresi artık açılmıyor. |
-| 0.350 | 18 Aralık 2026 | Uzaktan bağlantı koparsa tahtada tuş basılı kalmıyor. |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
