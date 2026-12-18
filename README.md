@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.340 (Arya)</b> · 18 Aralık 2026 · <a href="../../releases/download/v0.340/tahtapilot_0.340_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.350 (Melinda)</b> · 18 Aralık 2026 · <a href="../../releases/download/v0.350/tahtapilot_0.350_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.350 | 18 Aralık 2026 | Uzaktan bağlantı koparsa tahtada tuş basılı kalmıyor. |
 | 0.340 | 18 Aralık 2026 | Tahtanın ekranı uzak masaüstüyle bilgisayardan görülüp kullanılabilecek. |
 | 0.330 | 18 Aralık 2026 | Sunucunun ön yüzü artık her sürümle birlikte kendiliğinden güncelleniyor. |
 | 0.320 | 18 Aralık 2026 | Tahta, sahibinin bilgisayarından gelen SSH bağlantılarını sunucu üzerinden kabul eder. |
 | 0.310 | 17 Aralık 2026 | Tahta, okul ağında sunucuya ulaşmak için ek bir yedek yol kullanır. |
-| 0.300 | 17 Aralık 2026 | Sunum başlatma, tahtayı kapatma ve bağlantı karekodu daha güvenilir çalışır. |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
