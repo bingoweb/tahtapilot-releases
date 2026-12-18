@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.360 (Taylan)</b> · 18 Aralık 2026 · <a href="../../releases/download/v0.360/tahtapilot_0.360_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.361 (Arya)</b> · 18 Aralık 2026 · <a href="../../releases/download/v0.361/tahtapilot_0.361_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.361 | 18 Aralık 2026 | Telefon sayfası ve güncellemeler yeni sunucuda · [Ayrıntılar](../../releases/tag/v0.361) |
 | 0.360 | 18 Aralık 2026 | Otomatik güncellemenin ardından tahtada "Relogin or restarts required!" penceresi artık açılmıyor. |
 | 0.350 | 18 Aralık 2026 | Uzaktan bağlantı koparsa tahtada tuş basılı kalmıyor. |
 | 0.340 | 18 Aralık 2026 | Tahtanın ekranı uzak masaüstüyle bilgisayardan görülüp kullanılabilecek. |
 | 0.330 | 18 Aralık 2026 | Sunucunun ön yüzü artık her sürümle birlikte kendiliğinden güncelleniyor. |
-| 0.320 | 18 Aralık 2026 | Tahta, sahibinin bilgisayarından gelen SSH bağlantılarını sunucu üzerinden kabul eder. |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
