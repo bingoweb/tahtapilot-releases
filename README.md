@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.482 (Melinda)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.482/tahtapilot_0.482_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.3 (Taylan)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.48.3/tahtapilot_0.48.3_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.3 | 19 Aralık 2026 | Sıkıştırma uyarısı doğru nedeni söylüyor · [Ayrıntılar](../../releases/tag/v0.48.3) |
 | 0.482 | 19 Aralık 2026 | Dosya izinleri, metin düzenleme ve arşivler · [Ayrıntılar](../../releases/tag/v0.482) |
 | 0.481 | 19 Aralık 2026 | Sürüm numaraları üç parçalı oluyor · [Ayrıntılar](../../releases/tag/v0.481) |
 | 0.480 | 19 Aralık 2026 | Paket dosyaları, depolar ve zamanlanmış görevler bilgisayardan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.480) |
 | 0.470 | 19 Aralık 2026 | Tahtanın yazıcıları ve Bluetooth aygıtları bilgisayardan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.470) |
-| 0.460 | 19 Aralık 2026 | Tahtanın adı, saati, dili ve klavyesi bilgisayardan ayarlanıyor · [Ayrıntılar](../../releases/tag/v0.460) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
