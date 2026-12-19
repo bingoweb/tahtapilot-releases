@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.470 (Melinda)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.470/tahtapilot_0.470_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.480 (Taylan)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.480/tahtapilot_0.480_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.480 | 19 Aralık 2026 | Paket dosyaları, depolar ve zamanlanmış görevler bilgisayardan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.480) |
 | 0.470 | 19 Aralık 2026 | Tahtanın yazıcıları ve Bluetooth aygıtları bilgisayardan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.470) |
 | 0.460 | 19 Aralık 2026 | Tahtanın adı, saati, dili ve klavyesi bilgisayardan ayarlanıyor · [Ayrıntılar](../../releases/tag/v0.460) |
 | 0.450 | 19 Aralık 2026 | Tahtanın kullanıcı hesapları bilgisayardan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.450) |
 | 0.440 | 19 Aralık 2026 | Tahtanın ağı, diskleri ve açılış programları bilgisayarda · [Ayrıntılar](../../releases/tag/v0.440) |
-| 0.430 | 19 Aralık 2026 | Tahtanın terminali, işlemleri, hizmetleri ve günlükleri bilgisayarda · [Ayrıntılar](../../releases/tag/v0.430) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
