@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.48.6 (Taylan)</b> · 20 Aralık 2026 · <a href="../../releases/download/v0.48.6/tahtapilot_0.48.6_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.7 (Arya)</b> · 20 Aralık 2026 · <a href="../../releases/download/v0.48.7/tahtapilot_0.48.7_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.7 | 20 Aralık 2026 | Tahtada mesaj ve web sayfası gösterme, bağlantı denetimi; Bilgisayardaki yönetim ekranı yeniden düzenlendi · [Ayrıntılar](../../releases/tag/v0.48.7) |
 | 0.48.6 | 20 Aralık 2026 | Görünüm sayfası · [Ayrıntılar](../../releases/tag/v0.48.6) |
 | 0.48.5 | 20 Aralık 2026 | Güvenlik duvarı sayfası · [Ayrıntılar](../../releases/tag/v0.48.5) |
 | 0.48.4 | 19 Aralık 2026 | Sağlık ve donanım sayfası · [Ayrıntılar](../../releases/tag/v0.48.4) |
 | 0.48.3 | 19 Aralık 2026 | Sıkıştırma uyarısı doğru nedeni söylüyor · [Ayrıntılar](../../releases/tag/v0.48.3) |
-| 0.482 | 19 Aralık 2026 | Dosya izinleri, metin düzenleme ve arşivler · [Ayrıntılar](../../releases/tag/v0.482) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
