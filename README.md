@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.370 (Arya)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.370/tahtapilot_0.370_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.380 (Melinda)</b> · 19 Aralık 2026 · <a href="../../releases/download/v0.380/tahtapilot_0.380_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.380 | 19 Aralık 2026 | Tahtanın tamamı bilgisayardan tek ekranda yönetiliyor · [Ayrıntılar](../../releases/tag/v0.380) |
 | 0.370 | 19 Aralık 2026 | Tahta gece kendini temizliyor, sabah derse hazır bekliyor · [Ayrıntılar](../../releases/tag/v0.370) |
 | 0.364 | 19 Aralık 2026 | Gönderilen belge doğrudan ve Türkçe programda açılıyor · [Ayrıntılar](../../releases/tag/v0.364) |
 | 0.363 | 19 Aralık 2026 | Sunucunun yardımcı araçları da yenilendi · [Ayrıntılar](../../releases/tag/v0.363) |
 | 0.362 | 18 Aralık 2026 | Sunucunun tamamı yeniden yazıldı · [Ayrıntılar](../../releases/tag/v0.362) |
-| 0.361 | 18 Aralık 2026 | Telefon sayfası ve güncellemeler yeni sunucuda · [Ayrıntılar](../../releases/tag/v0.361) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
