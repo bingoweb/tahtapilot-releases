@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.48.17 (Melinda)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.17/tahtapilot_0.48.17_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.18 (Taylan)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.18/tahtapilot_0.48.18_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.18 | 21 Aralık 2026 | “Tahtalar” penceresi çok tahtayla daha rahat · [Ayrıntılar](../../releases/tag/v0.48.18) |
 | 0.48.17 | 21 Aralık 2026 | Windows kurulum betiği günlük yazamasa da durmuyor · [Ayrıntılar](../../releases/tag/v0.48.17) |
 | 0.48.16 | 21 Aralık 2026 | Windows tahta kurulumunda klasör izinleri tam sıfırlanıyor · [Ayrıntılar](../../releases/tag/v0.48.16) |
 | 0.48.15 | 21 Aralık 2026 | Windows tahta hizmeti ek program kurmadan açılıyor · [Ayrıntılar](../../releases/tag/v0.48.15) |
 | 0.48.14 | 21 Aralık 2026 | Windows tahta hizmeti, yüklü PowerShell sürümünden etkilenmiyor · [Ayrıntılar](../../releases/tag/v0.48.14) |
-| 0.48.13 | 21 Aralık 2026 | Windows tahtalar kendiliğinden güncelleniyor · [Ayrıntılar](../../releases/tag/v0.48.13) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
