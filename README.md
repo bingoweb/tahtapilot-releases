@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.48.10 (Arya)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.10/tahtapilot_0.48.10_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.11 (Melinda)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.11/tahtapilot_0.48.11_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.11 | 21 Aralık 2026 | Windows yüklü akıllı tahtalar için ilk temel · [Ayrıntılar](../../releases/tag/v0.48.11) |
 | 0.48.10 | 21 Aralık 2026 | Geri dönülemeyen güncelleme kendiliğinden yeniden deneniyor · [Ayrıntılar](../../releases/tag/v0.48.10) |
 | 0.48.9 | 21 Aralık 2026 | Kapalı tahta bilgisayardan açılabiliyor; Yönetim ekranında ince ayarlar; Yarım kalan güncellemeden sonra uzaktan yönetim geri geliyor; Sunucu işi biten kayıtları kendiliğinden siliyor; Güncelleme, kaynağa ulaşılamadığında da sürüyor; Yeni tahtaları ayırt etmek kolaylaşıyor · [Ayrıntılar](../../releases/tag/v0.48.9) |
 | 0.48.8 | 20 Aralık 2026 | Tarayıcılar sayfası; Senaryolar ve Olaylar; Yönetim ekranı baştan tasarlandı; Birden çok tahta tek programdan yönetiliyor · [Ayrıntılar](../../releases/tag/v0.48.8) |
 | 0.48.7 | 20 Aralık 2026 | Tahtada mesaj ve web sayfası gösterme, bağlantı denetimi; Bilgisayardaki yönetim ekranı yeniden düzenlendi · [Ayrıntılar](../../releases/tag/v0.48.7) |
-| 0.48.6 | 20 Aralık 2026 | Görünüm sayfası · [Ayrıntılar](../../releases/tag/v0.48.6) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
