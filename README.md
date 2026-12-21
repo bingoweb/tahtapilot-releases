@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.48.13 (Arya)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.13/tahtapilot_0.48.13_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.14 (Melinda)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.14/tahtapilot_0.48.14_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.14 | 21 Aralık 2026 | Windows tahta hizmeti, yüklü PowerShell sürümünden etkilenmiyor · [Ayrıntılar](../../releases/tag/v0.48.14) |
 | 0.48.13 | 21 Aralık 2026 | Windows tahtalar kendiliğinden güncelleniyor · [Ayrıntılar](../../releases/tag/v0.48.13) |
 | 0.48.12 | 21 Aralık 2026 | Windows kurulum betiği düzeltildi · [Ayrıntılar](../../releases/tag/v0.48.12) |
 | 0.48.11 | 21 Aralık 2026 | Windows yüklü akıllı tahtalar için ilk temel · [Ayrıntılar](../../releases/tag/v0.48.11) |
 | 0.48.10 | 21 Aralık 2026 | Geri dönülemeyen güncelleme kendiliğinden yeniden deneniyor · [Ayrıntılar](../../releases/tag/v0.48.10) |
-| 0.48.9 | 21 Aralık 2026 | Kapalı tahta bilgisayardan açılabiliyor; Yönetim ekranında ince ayarlar; Yarım kalan güncellemeden sonra uzaktan yönetim geri geliyor; Sunucu işi biten kayıtları kendiliğinden siliyor; Güncelleme, kaynağa ulaşılamadığında da sürüyor; Yeni tahtaları ayırt etmek kolaylaşıyor · [Ayrıntılar](../../releases/tag/v0.48.9) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
