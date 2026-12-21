@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.48.21 (Taylan)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.21/tahtapilot_0.48.21_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.48.22 (Arya)</b> · 21 Aralık 2026 · <a href="../../releases/download/v0.48.22/tahtapilot_0.48.22_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.48.22 | 21 Aralık 2026 | Windows tahtalar bağlantı ayarları olmadan da kendini toparlıyor · [Ayrıntılar](../../releases/tag/v0.48.22) |
 | 0.48.21 | 21 Aralık 2026 | Windows sistem bağlantı ayarları artık okunuyor · [Ayrıntılar](../../releases/tag/v0.48.21) |
 | 0.48.20 | 21 Aralık 2026 | Windows güncellemesi durmuş hizmeti de yeniden başlatıyor · [Ayrıntılar](../../releases/tag/v0.48.20) |
 | 0.48.19 | 21 Aralık 2026 | Windows tahtada hizmetin neden başlamadığı artık görülebiliyor · [Ayrıntılar](../../releases/tag/v0.48.19) |
 | 0.48.18 | 21 Aralık 2026 | “Tahtalar” penceresi çok tahtayla daha rahat · [Ayrıntılar](../../releases/tag/v0.48.18) |
-| 0.48.17 | 21 Aralık 2026 | Windows kurulum betiği günlük yazamasa da durmuyor · [Ayrıntılar](../../releases/tag/v0.48.17) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
