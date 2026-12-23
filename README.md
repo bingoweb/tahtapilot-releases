@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.55.1 (Melinda)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.55.1/tahtapilot_0.55.1_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.55.2 (Taylan)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.55.2/tahtapilot_0.55.2_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.55.2 | 23 Aralık 2026 | Windows tahtada masaüstüne gönderme hızlandı · [Ayrıntılar](../../releases/tag/v0.55.2) |
 | 0.55.1 | 23 Aralık 2026 | Windows paketi yeniden yayında · [Ayrıntılar](../../releases/tag/v0.55.1) |
 | 0.55.0 | 23 Aralık 2026 | Windows tahtaya dosya gönderme ve tahtadan dosya alma · [Ayrıntılar](../../releases/tag/v0.55.0) |
 | 0.54.0 | 23 Aralık 2026 | Windows tahtada bağlantı denetimi · [Ayrıntılar](../../releases/tag/v0.54.0) |
 | 0.53.0 | 23 Aralık 2026 | Windows tahtada güvenlik duvarı · [Ayrıntılar](../../releases/tag/v0.53.0) |
-| 0.52.0 | 23 Aralık 2026 | Windows tahtada kullanıcı ve yazıcı işlemleri · [Ayrıntılar](../../releases/tag/v0.52.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
