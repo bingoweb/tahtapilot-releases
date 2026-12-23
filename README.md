@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.56.0 (Melinda)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.56.0/tahtapilot_0.56.0_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.56.1 (Taylan)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.56.1/tahtapilot_0.56.1_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.56.1 | 23 Aralık 2026 | Karekodla telefon bağlama yeniden yapıldı · [Ayrıntılar](../../releases/tag/v0.56.1) |
 | 0.56.0 | 23 Aralık 2026 | Windows tahtaya program kurma ve kaldırma · [Ayrıntılar](../../releases/tag/v0.56.0) |
 | 0.55.2 | 23 Aralık 2026 | Windows tahtada masaüstüne gönderme hızlandı · [Ayrıntılar](../../releases/tag/v0.55.2) |
 | 0.55.1 | 23 Aralık 2026 | Windows paketi yeniden yayında · [Ayrıntılar](../../releases/tag/v0.55.1) |
 | 0.55.0 | 23 Aralık 2026 | Windows tahtaya dosya gönderme ve tahtadan dosya alma · [Ayrıntılar](../../releases/tag/v0.55.0) |
-| 0.54.0 | 23 Aralık 2026 | Windows tahtada bağlantı denetimi · [Ayrıntılar](../../releases/tag/v0.54.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
