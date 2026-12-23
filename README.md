@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.58.1 (Melinda)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.58.1/tahtapilot_0.58.1_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.59.0 (Melinda)</b> · 23 Aralık 2026 · <a href="../../releases/download/v0.59.0/tahtapilot_0.59.0_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.59.0 | 23 Aralık 2026 | Windows tahtada otomatik oturum açma · [Ayrıntılar](../../releases/tag/v0.59.0) |
 | 0.58.1 | 23 Aralık 2026 | Telefondaki komutlar daha sağlam · [Ayrıntılar](../../releases/tag/v0.58.1) |
 | 0.58.0 | 23 Aralık 2026 | Windows tahtada site kapatma, açılış programları ve duvar kâğıdı · [Ayrıntılar](../../releases/tag/v0.58.0) |
 | 0.57.0 | 23 Aralık 2026 | Telefondaki kumanda sadeleşti · [Ayrıntılar](../../releases/tag/v0.57.0) |
 | 0.56.1 | 23 Aralık 2026 | Karekodla telefon bağlama yeniden yapıldı · [Ayrıntılar](../../releases/tag/v0.56.1) |
-| 0.56.0 | 23 Aralık 2026 | Windows tahtaya program kurma ve kaldırma · [Ayrıntılar](../../releases/tag/v0.56.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
