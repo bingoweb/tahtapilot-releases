@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.62.0 (Melinda)</b> · 24 Aralık 2026 · <a href="../../releases/download/v0.62.0/tahtapilot_0.62.0_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.62.1 (Taylan)</b> · 24 Aralık 2026 · <a href="../../releases/download/v0.62.1/tahtapilot_0.62.1_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.62.1 | 24 Aralık 2026 | Yavaş telefonlarda büyük videolar yarıda kalmıyor · [Ayrıntılar](../../releases/tag/v0.62.1) |
 | 0.62.0 | 24 Aralık 2026 | Büyük videolar küçülerek gidiyor · [Ayrıntılar](../../releases/tag/v0.62.0) |
 | 0.61.0 | 24 Aralık 2026 | Büyük videolar beklemeden başlıyor · [Ayrıntılar](../../releases/tag/v0.61.0) |
 | 0.60.0 | 23 Aralık 2026 | İleri ayarlar · [Ayrıntılar](../../releases/tag/v0.60.0) |
 | 0.59.1 | 23 Aralık 2026 | Belge ve tabloda tam ekran, her tahtada resim kumandası · [Ayrıntılar](../../releases/tag/v0.59.1) |
-| 0.59.0 | 23 Aralık 2026 | Windows tahtada otomatik oturum açma · [Ayrıntılar](../../releases/tag/v0.59.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
