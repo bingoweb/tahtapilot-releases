@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.63.7 (Arya)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.7/tahtapilot_0.63.7_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.63.8 (Melinda)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.8/tahtapilot_0.63.8_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.63.8 | 26 Aralık 2026 | Daha önce açtığınız sayfa hemen karşınızda · [Ayrıntılar](../../releases/tag/v0.63.8) |
 | 0.63.7 | 26 Aralık 2026 | Yönetim ekranının sayfaları daha çabuk doluyor · [Ayrıntılar](../../releases/tag/v0.63.7) |
 | 0.63.6 | 26 Aralık 2026 | Yönetim ekranı tahtanın gerçek değerlerini gösteriyor · [Ayrıntılar](../../releases/tag/v0.63.6) |
 | 0.63.5 | 26 Aralık 2026 | Yanıtsız kalan istek yok · [Ayrıntılar](../../releases/tag/v0.63.5) |
 | 0.63.4 | 26 Aralık 2026 | Uzun süren kurulum sürümü atlatmıyor; Tuşlar iki kez çalışmıyor, beklerken belli oluyor · [Ayrıntılar](../../releases/tag/v0.63.4) |
-| 0.63.3 | 26 Aralık 2026 | Bilgi ve değeri yan yana; Bütün sayfalar elden geçti · [Ayrıntılar](../../releases/tag/v0.63.3) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
