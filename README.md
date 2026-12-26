@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.63.1 (Arya)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.1/tahtapilot_0.63.1_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.63.2 (Melinda)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.2/tahtapilot_0.63.2_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.63.2 | 26 Aralık 2026 | Sorular, menüler ve iletiler de panelin parçası oldu · [Ayrıntılar](../../releases/tag/v0.63.2) |
 | 0.63.1 | 26 Aralık 2026 | Dolu tahtada yeni dosyaya yer açılıyor; Belleği dolu telefonda ekran takılmıyor; Bozuk bir paket güncellemeleri durdurmuyor · [Ayrıntılar](../../releases/tag/v0.63.1) |
 | 0.63.0 | 26 Aralık 2026 | Tahta ekranı gerçek bir panel gibi görünüyor · [Ayrıntılar](../../releases/tag/v0.63.0) |
 | 0.62.4 | 25 Aralık 2026 | Bağlantı koparken yapılan değişiklik yarım kalmıyor · [Ayrıntılar](../../releases/tag/v0.62.4) |
 | 0.62.3 | 25 Aralık 2026 | Bilgisayar programında tahta listesi düzenlenebiliyor · [Ayrıntılar](../../releases/tag/v0.62.3) |
-| 0.62.2 | 25 Aralık 2026 | Windows tahtada her web adresi doğru açılıyor; Pardus tahtada yalnız işe yarayan ayarlar görünüyor; Windows tahtanın olayları doğru anlatılıyor · [Ayrıntılar](../../releases/tag/v0.62.2) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
