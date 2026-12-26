@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.62.4 (Taylan)</b> · 25 Aralık 2026 · <a href="../../releases/download/v0.62.4/tahtapilot_0.62.4_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.63.0 (Taylan)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.0/tahtapilot_0.63.0_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.63.0 | 26 Aralık 2026 | Tahta ekranı gerçek bir panel gibi görünüyor · [Ayrıntılar](../../releases/tag/v0.63.0) |
 | 0.62.4 | 25 Aralık 2026 | Bağlantı koparken yapılan değişiklik yarım kalmıyor · [Ayrıntılar](../../releases/tag/v0.62.4) |
 | 0.62.3 | 25 Aralık 2026 | Bilgisayar programında tahta listesi düzenlenebiliyor · [Ayrıntılar](../../releases/tag/v0.62.3) |
 | 0.62.2 | 25 Aralık 2026 | Windows tahtada her web adresi doğru açılıyor; Pardus tahtada yalnız işe yarayan ayarlar görünüyor; Windows tahtanın olayları doğru anlatılıyor · [Ayrıntılar](../../releases/tag/v0.62.2) |
 | 0.62.1 | 24 Aralık 2026 | Yavaş telefonlarda büyük videolar yarıda kalmıyor · [Ayrıntılar](../../releases/tag/v0.62.1) |
-| 0.62.0 | 24 Aralık 2026 | Büyük videolar küçülerek gidiyor · [Ayrıntılar](../../releases/tag/v0.62.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
