@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.63.5 (Melinda)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.5/tahtapilot_0.63.5_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.63.6 (Taylan)</b> · 26 Aralık 2026 · <a href="../../releases/download/v0.63.6/tahtapilot_0.63.6_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.63.6 | 26 Aralık 2026 | Yönetim ekranı tahtanın gerçek değerlerini gösteriyor · [Ayrıntılar](../../releases/tag/v0.63.6) |
 | 0.63.5 | 26 Aralık 2026 | Yanıtsız kalan istek yok · [Ayrıntılar](../../releases/tag/v0.63.5) |
 | 0.63.4 | 26 Aralık 2026 | Uzun süren kurulum sürümü atlatmıyor; Tuşlar iki kez çalışmıyor, beklerken belli oluyor · [Ayrıntılar](../../releases/tag/v0.63.4) |
 | 0.63.3 | 26 Aralık 2026 | Bilgi ve değeri yan yana; Bütün sayfalar elden geçti · [Ayrıntılar](../../releases/tag/v0.63.3) |
 | 0.63.2 | 26 Aralık 2026 | Sorular, menüler ve iletiler de panelin parçası oldu · [Ayrıntılar](../../releases/tag/v0.63.2) |
-| 0.63.1 | 26 Aralık 2026 | Dolu tahtada yeni dosyaya yer açılıyor; Belleği dolu telefonda ekran takılmıyor; Bozuk bir paket güncellemeleri durdurmuyor · [Ayrıntılar](../../releases/tag/v0.63.1) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
