@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.68.0 (Melinda)</b> · 27 Aralık 2026 · <a href="../../releases/download/v0.68.0/tahtapilot_0.68.0_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.68.1 (Taylan)</b> · 27 Aralık 2026 · <a href="../../releases/download/v0.68.1/tahtapilot_0.68.1_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.68.1 | 27 Aralık 2026 | Kurulum sürerken tahta kapatılmıyor · [Ayrıntılar](../../releases/tag/v0.68.1) |
 | 0.68.0 | 27 Aralık 2026 | Programı ve güncellemeleri birkaç tahtaya tek seferde kurun · [Ayrıntılar](../../releases/tag/v0.68.0) |
 | 0.67.0 | 26 Aralık 2026 | Ayarları bir kez yapın, öteki tahtalara kopyalayın · [Ayrıntılar](../../releases/tag/v0.67.0) |
 | 0.66.0 | 26 Aralık 2026 | Dosyayı birkaç tahtaya tek seferde gönderin · [Ayrıntılar](../../releases/tag/v0.66.0) |
 | 0.65.0 | 26 Aralık 2026 | Birkaç tahtada tek seferde iş yapın · [Ayrıntılar](../../releases/tag/v0.65.0) |
-| 0.64.0 | 26 Aralık 2026 | Bütün tahtalarınız tek sayfada · [Ayrıntılar](../../releases/tag/v0.64.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
