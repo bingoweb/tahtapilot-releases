@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.69.1 (Arya)</b> · 28 Aralık 2026 · <a href="../../releases/download/v0.69.1/tahtapilot_0.69.1_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.70.0 (Arya)</b> · 29 Aralık 2026 · <a href="../../releases/download/v0.70.0/tahtapilot_0.70.0_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.70.0 | 29 Aralık 2026 | Tahta kapatmak yerine uyutulabiliyor · [Ayrıntılar](../../releases/tag/v0.70.0) |
 | 0.69.1 | 28 Aralık 2026 | Güvenlik duvarı olan tahta da güncelleniyor · [Ayrıntılar](../../releases/tag/v0.69.1) |
 | 0.69.0 | 28 Aralık 2026 | Tahtalar ikinci bir bilgisayardan da yönetiliyor · [Ayrıntılar](../../releases/tag/v0.69.0) |
 | 0.68.1 | 27 Aralık 2026 | Kurulum sürerken tahta kapatılmıyor · [Ayrıntılar](../../releases/tag/v0.68.1) |
 | 0.68.0 | 27 Aralık 2026 | Programı ve güncellemeleri birkaç tahtaya tek seferde kurun · [Ayrıntılar](../../releases/tag/v0.68.0) |
-| 0.67.0 | 26 Aralık 2026 | Ayarları bir kez yapın, öteki tahtalara kopyalayın · [Ayrıntılar](../../releases/tag/v0.67.0) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
