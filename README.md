@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.71.1 (Taylan)</b> · 30 Aralık 2026 · <a href="../../releases/download/v0.71.1/tahtapilot_0.71.1_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.71.2 (Arya)</b> · 30 Aralık 2026 · <a href="../../releases/download/v0.71.2/tahtapilot_0.71.2_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.71.2 | 30 Aralık 2026 | Güç düğmesi soru sormadan uyutuyor; Ağ gelmediğinde tahta açılışta uzun süre beklemiyor; Tahta ekranı artık açık olan oturumu gösteriyor · [Ayrıntılar](../../releases/tag/v0.71.2) |
 | 0.71.1 | 30 Aralık 2026 | Kısa ağ kesintisi artık güncelleme hatası sayılmıyor · [Ayrıntılar](../../releases/tag/v0.71.1) |
 | 0.71.0 | 30 Aralık 2026 | Telefondaki tahta resmine dokunabilirsiniz · [Ayrıntılar](../../releases/tag/v0.71.0) |
 | 0.70.3 | 30 Aralık 2026 | Birlikte gönderilen dosyalardan yalnız ilki açılıyor · [Ayrıntılar](../../releases/tag/v0.70.3) |
 | 0.70.2 | 29 Aralık 2026 | Windows tahtalarda daha sağlam bir hizmet; Telefonda yarım kalan bağlantı artık yanıltmıyor; Bilgisayar programında taşınamayan dosya kaybolmuyor · [Ayrıntılar](../../releases/tag/v0.70.2) |
-| 0.70.1 | 29 Aralık 2026 | Tahtanın güç düğmesi artık uyutuyor · [Ayrıntılar](../../releases/tag/v0.70.1) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
