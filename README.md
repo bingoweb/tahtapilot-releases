@@ -7,7 +7,7 @@
 <p align="center">Telefonundaki dosyayı akıllı tahtada aç.</p>
 
 <!-- AUTO:LATEST -->
-<p align="center"><b>Son sürüm: 0.71.3 (Melinda)</b> · 30 Aralık 2026 · <a href="../../releases/download/v0.71.3/tahtapilot_0.71.3_amd64.deb">Tahta paketini indir</a></p>
+<p align="center"><b>Son sürüm: 0.71.4 (Taylan)</b> · 30 Aralık 2026 · <a href="../../releases/download/v0.71.4/tahtapilot_0.71.4_amd64.deb">Tahta paketini indir</a></p>
 <!-- /AUTO:LATEST -->
 
 ## Nereden çıktı?
@@ -92,11 +92,11 @@ Sonraki güncellemeleri tahta kendisi kuruyor. Yeni bir sürüm çıktığında 
 <!-- AUTO:HISTORY -->
 | Sürüm | Tarih | Yenilikler |
 | --- | --- | --- |
+| 0.71.4 | 30 Aralık 2026 | Uzaktan kilit açma artık boşa gitmiyor · [Ayrıntılar](../../releases/tag/v0.71.4) |
 | 0.71.3 | 30 Aralık 2026 | Pardus masaüstü yüklü tahtalar da yönetilebiliyor · [Ayrıntılar](../../releases/tag/v0.71.3) |
 | 0.71.2 | 30 Aralık 2026 | Güç düğmesi soru sormadan uyutuyor; Ağ gelmediğinde tahta açılışta uzun süre beklemiyor; Tahta ekranı artık açık olan oturumu gösteriyor · [Ayrıntılar](../../releases/tag/v0.71.2) |
 | 0.71.1 | 30 Aralık 2026 | Kısa ağ kesintisi artık güncelleme hatası sayılmıyor · [Ayrıntılar](../../releases/tag/v0.71.1) |
 | 0.71.0 | 30 Aralık 2026 | Telefondaki tahta resmine dokunabilirsiniz · [Ayrıntılar](../../releases/tag/v0.71.0) |
-| 0.70.3 | 30 Aralık 2026 | Birlikte gönderilen dosyalardan yalnız ilki açılıyor · [Ayrıntılar](../../releases/tag/v0.70.3) |
 <!-- /AUTO:HISTORY -->
 
 ## Kullanım
